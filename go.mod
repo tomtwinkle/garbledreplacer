@@ -1,5 +1,5 @@
 module github.com/tomtwinkle/garbledreplacer
 
-go 1.25
+go 1.25.0
 
-require golang.org/x/text v0.34.0
+require golang.org/x/text v0.39.0
